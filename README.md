@@ -18,8 +18,7 @@ Here are some ideas to get you started:
 -->
 
 👩🏻 An enthusiastic programmer focused on **front-end development for web applications**.
-
-💻 currently manage to improve my understanding of _ReactJS_.
+💻 Currently improving my understanding of _ReactJS_.
 
 ### Skills
 
