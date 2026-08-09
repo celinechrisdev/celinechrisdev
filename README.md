@@ -1,3 +1,5 @@
+![Celine Christian](img/github-header-banner.png)
+
 ## Hello world, I'm Celine Christian 👋
 
 <!--
