@@ -1,6 +1,6 @@
 ![Celine Christian](img/github-header-banner.png)
 
-## Hello world, I'm Celine Christian 👋
+## ⭐ Welcome to My Page! ⭐
 
 <!--
 **celinechrisdev/celinechrisdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -17,4 +17,4 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-- 🔭 I’m currently working on front-end web app development.
+👩🏻‍💻 I’m currently working on front-end development for web applications.
